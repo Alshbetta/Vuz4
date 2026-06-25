@@ -1,0 +1,263 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9EB15531-5064-4903-B031-3D32846A0A12}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Football_club</RootNamespace>
+    <AssemblyName>Football_club</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Clubs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Clubs.Designer.cs">
+      <DependentUpon>Clubs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dolzhnosti.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dolzhnosti.Designer.cs">
+      <DependentUpon>Dolzhnosti.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EditPersonal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditPersonal.Designer.cs">
+      <DependentUpon>EditPersonal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EditPlayer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditPlayer.Designer.cs">
+      <DependentUpon>EditPlayer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Football_clubDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Football_clubDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Games.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Games.Designer.cs">
+      <DependentUpon>Games.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Injuries.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Injuries.Designer.cs">
+      <DependentUpon>Injuries.cs</DependentUpon>
+    </Compile>
+    <Compile Include="League.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="League.Designer.cs">
+      <DependentUpon>League.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Personal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Personal.Designer.cs">
+      <DependentUpon>Personal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PhysProcedures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PhysProcedures.Designer.cs">
+      <DependentUpon>PhysProcedures.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Players.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Players.Designer.cs">
+      <DependentUpon>Players.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Positions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Positions.Designer.cs">
+      <DependentUpon>Positions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Tournament.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Tournament.Designer.cs">
+      <DependentUpon>Tournament.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Trainings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Trainings.Designer.cs">
+      <DependentUpon>Trainings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ZapolnennostKluba.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ZapolnennostKluba.Designer.cs">
+      <DependentUpon>ZapolnennostKluba.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Clubs.resx">
+      <DependentUpon>Clubs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dolzhnosti.resx">
+      <DependentUpon>Dolzhnosti.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditPersonal.resx">
+      <DependentUpon>EditPersonal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditPlayer.resx">
+      <DependentUpon>EditPlayer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Games.resx">
+      <DependentUpon>Games.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Injuries.resx">
+      <DependentUpon>Injuries.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="League.resx">
+      <DependentUpon>League.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Personal.resx">
+      <DependentUpon>Personal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PhysProcedures.resx">
+      <DependentUpon>PhysProcedures.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Players.resx">
+      <DependentUpon>Players.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Positions.resx">
+      <DependentUpon>Positions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Tournament.resx">
+      <DependentUpon>Tournament.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Trainings.resx">
+      <DependentUpon>Trainings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ZapolnennostKluba.resx">
+      <DependentUpon>ZapolnennostKluba.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Football_clubDataSet.xsc">
+      <DependentUpon>Football_clubDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Football_clubDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>Football_clubDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Football_clubDataSet.xss">
+      <DependentUpon>Football_clubDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pngtree-illustration-character-play-football-sports-png-image_3887926.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\_24908-2243.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>5</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>7</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
